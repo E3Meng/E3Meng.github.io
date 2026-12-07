@@ -1,26 +1,30 @@
+not in use
 ---
-title: "About"
+title: "About Me"
 ---
 
-About this site
+# Hello, I'm Ethan Meng.
 
-```{python}
-import pandas as pd
+**Applied Business Analytics Student | Boston University**
 
-df = pd.DataFrame({
-    "Name": ["Alice", "Bob", "Charlie"],
-    "Score": [85, 92, 78]
-})
+I am a graduate student in Applied Business Analytics at Boston University, interested in using data and technology to solve business problems and support better decision-making.
 
-print("Scores:")
-display(df)
-```
-```{python}
-num1 = 10
-num2 = 20
-total = num1 + num2
+My experience includes data analysis, statistical modeling, machine learning, and data visualization. I enjoy working with tools such as Python, SQL, PySpark, and R to transform complex datasets into meaningful insights.
 
-print("x =", num1)
-print("y =", num2)
-print("x + y =", total)
-```
+I am particularly interested in opportunities in data analytics, business intelligence, and data science, where I can combine analytical thinking with technical skills to create practical business solutions.
+
+## Areas of Interest
+
+- Data Analytics and Business Intelligence
+- Machine Learning and Predictive Modeling
+- Statistical Analysis and Data Visualization
+- Data Engineering and Big Data Analytics
+
+## Technical Skills
+
+| Category | Tools |
+|---|---|
+| Programming | Python, R, SQL |
+| Data Processing | PySpark, Pandas, DuckDB |
+| Analytics | Machine Learning, Statistical Modeling |
+| Visualization | Power BI, Tableau, Plotly |

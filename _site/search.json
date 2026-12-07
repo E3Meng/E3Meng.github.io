@@ -2,15 +2,50 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "Welcome to My Website",
+    "title": "About Me",
     "section": "",
-    "text": "Hello, World!\nWelcome to my Quarto website."
+    "text": "Applied Business Analytics Student | Boston University\nI am a graduate student in Applied Business Analytics at Boston University, interested in using data and technology to solve business problems and support better decision-making.\nMy experience includes data analysis, statistical modeling, machine learning, and data visualization. I enjoy working with tools such as Python, SQL, PySpark, and R to transform complex datasets into meaningful insights.\nI am particularly interested in opportunities in data analytics, business intelligence, and data science, where I can combine analytical thinking with technical skills to create practical business solutions.\n\n\n\nData Analytics and Business Intelligence\nMachine Learning and Predictive Modeling\nStatistical Analysis and Data Visualization\nData Engineering and Big Data Analytics\n\n\n\n\n\n\n\nCategory\nTools\n\n\n\n\nProgramming\nPython, R, SQL\n\n\nData Processing\nPySpark, Pandas, DuckDB\n\n\nAnalytics\nMachine Learning, Statistical Modeling\n\n\nVisualization\nPower BI, Tableau, Plotly"
   },
   {
     "objectID": "about.html",
     "href": "about.html",
-    "title": "About",
+    "title": "About Me",
     "section": "",
-    "text": "About this site\n\nimport pandas as pd\n\ndf = pd.DataFrame({\n    \"Name\": [\"Alice\", \"Bob\", \"Charlie\"],\n    \"Score\": [85, 92, 78]\n})\n\ndf\n\n\n\n\n\n\n\n\nName\nScore\n\n\n\n\n0\nAlice\n85\n\n\n1\nBob\n92\n\n\n2\nCharlie\n78"
+    "text": "Applied Business Analytics Student | Boston University\nI am a graduate student in Applied Business Analytics at Boston University, interested in using data and technology to solve business problems and support better decision-making.\nMy experience includes data analysis, statistical modeling, machine learning, and data visualization. I enjoy working with tools such as Python, SQL, PySpark, and R to transform complex datasets into meaningful insights.\nI am particularly interested in opportunities in data analytics, business intelligence, and data science, where I can combine analytical thinking with technical skills to create practical business solutions.\n\n\n\nData Analytics and Business Intelligence\nMachine Learning and Predictive Modeling\nStatistical Analysis and Data Visualization\nData Engineering and Big Data Analytics\n\n\n\n\n\n\n\nCategory\nTools\n\n\n\n\nProgramming\nPython, R, SQL\n\n\nData Processing\nPySpark, Pandas, DuckDB\n\n\nAnalytics\nMachine Learning, Statistical Modeling\n\n\nVisualization\nPower BI, Tableau, Plotly"
+  },
+  {
+    "objectID": "about.html#areas-of-interest",
+    "href": "about.html#areas-of-interest",
+    "title": "About Me",
+    "section": "Areas of Interest",
+    "text": "Areas of Interest\n\nData Analytics and Business Intelligence\nMachine Learning and Predictive Modeling\nStatistical Analysis and Data Visualization\nData Engineering and Big Data Analytics"
+  },
+  {
+    "objectID": "about.html#technical-skills",
+    "href": "about.html#technical-skills",
+    "title": "About Me",
+    "section": "Technical Skills",
+    "text": "Technical Skills\n\n\n\nCategory\nTools\n\n\n\n\nProgramming\nPython, R, SQL\n\n\nData Processing\nPySpark, Pandas, DuckDB\n\n\nAnalytics\nMachine Learning, Statistical Modeling\n\n\nVisualization\nPower BI, Tableau, Plotly"
+  },
+  {
+    "objectID": "index.html#areas-of-interest",
+    "href": "index.html#areas-of-interest",
+    "title": "About Me",
+    "section": "",
+    "text": "Data Analytics and Business Intelligence\nMachine Learning and Predictive Modeling\nStatistical Analysis and Data Visualization\nData Engineering and Big Data Analytics"
+  },
+  {
+    "objectID": "index.html#technical-skills",
+    "href": "index.html#technical-skills",
+    "title": "About Me",
+    "section": "",
+    "text": "Category\nTools\n\n\n\n\nProgramming\nPython, R, SQL\n\n\nData Processing\nPySpark, Pandas, DuckDB\n\n\nAnalytics\nMachine Learning, Statistical Modeling\n\n\nVisualization\nPower BI, Tableau, Plotly"
+  },
+  {
+    "objectID": "about.html#title-about-me",
+    "href": "about.html#title-about-me",
+    "title": "About Me",
+    "section": "title: “About Me”",
+    "text": "title: “About Me”"
   }
 ]

@@ -2,10 +2,34 @@
 title: "Welcome to My Website"
 author: "Ethan Meng"
 date: "2026-09-22"
-format:
-  html:
-    theme: journal
-    toc: true
 ---
-# Hello, World!  
-Welcome to my Quarto website.  
+
+---
+title: "About Me"
+---
+
+# Hello, I'm Ethan Meng.
+
+**Applied Business Analytics Student | Boston University**
+
+I am a graduate student in Applied Business Analytics at Boston University, interested in using data and technology to solve business problems and support better decision-making.
+
+My experience includes data analysis, statistical modeling, machine learning, and data visualization. I enjoy working with tools such as Python, SQL, PySpark, and R to transform complex datasets into meaningful insights.
+
+I am particularly interested in opportunities in data analytics, business intelligence, and data science, where I can combine analytical thinking with technical skills to create practical business solutions.
+
+## Areas of Interest
+
+- Data Analytics and Business Intelligence
+- Machine Learning and Predictive Modeling
+- Statistical Analysis and Data Visualization
+- Data Engineering and Big Data Analytics
+
+## Technical Skills
+
+| Category | Tools |
+|---|---|
+| Programming | Python, R, SQL |
+| Data Processing | PySpark, Pandas, DuckDB |
+| Analytics | Machine Learning, Statistical Modeling |
+| Visualization | Power BI, Tableau, Plotly |
