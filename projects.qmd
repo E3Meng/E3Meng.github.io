@@ -1,0 +1,134 @@
+
+---
+title: "Projects"
+---
+
+# My Projects
+
+Here are some of the academic and research projects I have worked on, demonstrating my experience in data analytics, machine learning, and business problem-solving.
+
+
+## 1. Salary Prediction Using Machine Learning
+
+**Technologies:** Python · PySpark · Machine Learning · Statistical Modeling
+
+Developed machine learning models to predict job salaries using the Met Career Compass job postings dataset.
+
+**Key Contributions:**
+- Processed and prepared job posting data using PySpark.
+- Built Generalized Linear Regression, Polynomial Regression, and Random Forest models.
+- Evaluated model performance using RMSE, MAE, R², AIC, and BIC.
+- Compared model performance to identify the most effective prediction approach.
+
+### Model Performance
+
+| Metric | GLR | Polynomial | Random Forest |
+|---|---:|---:|---:|
+| RMSE | $28,841.41 | $29,301.92 | **$25,703.13** |
+| MAE | $16,928.31 | $17,214.72 | **$14,927.88** |
+| R² | 0.2371 | 0.2125 | **0.3941** |
+| AIC | **24,285.46** | 24,285.97 | N/A |
+| BIC | **24,646.59** | 24,652.05 | N/A |
+
+**Key Findings:**
+
+Random Forest achieved the best predictive performance, with the lowest RMSE and MAE and the highest R². It explained approximately 39.41% of the salary variation in the test dataset. GLR had slightly lower AIC and BIC than Polynomial Regression, while Polynomial Regression did not improve prediction accuracy.
+
+**What I Learned:** Gained practical experience in distributed data processing, feature engineering, machine learning pipelines, and model evaluation using PySpark.
+
+### Model Performance Visualization
+
+```{python}
+#| echo: false
+import pandas as pd
+import plotly.express as px
+
+# Model evaluation results
+df = pd.DataFrame({
+    "Model": ["GLR", "Polynomial", "Random Forest"],
+    "RMSE": [28841.41, 29301.92, 25703.13],
+    "MAE": [16928.31, 17214.72, 14927.88]
+})
+
+# Reshape data for plotting
+df_long = df.melt(
+    id_vars="Model",
+    var_name="Metric",
+    value_name="Error"
+)
+
+# Create grouped bar chart
+fig = px.bar(
+    df_long,
+    x="Metric",
+    y="Error",
+    color="Model",
+    barmode="group",
+    text_auto=",.0f",
+    title="Model Prediction Error Comparison",
+    labels={
+        "Metric": "Evaluation Metric",
+        "Error": "Prediction Error ($)",
+        "Model": "Model Type"
+    },
+    color_discrete_sequence=["#2878B5", "#E69F00", "#269B75"]
+)
+
+fig.update_layout(
+    template="plotly_white",
+    title_x=0.5,
+    yaxis_tickprefix="$",
+    yaxis_tickformat=",",
+    legend_title="Model Type",
+    height=450
+)
+
+fig.show()
+```
+
+---
+
+## 2. Met Career Compass Data Analysis
+
+**Technologies:** PySpark · SQL · DuckDB · Python
+
+Worked with a large job market dataset to explore employment trends and transform raw data into structured, analytical datasets.
+
+**Key Contributions:**
+- Processed large volumes of job posting data using PySpark.
+- Designed relational tables for job postings, companies, industries, and locations.
+- Used SQL to analyze salary trends, employment patterns, and geographic differences.
+- Explored data warehousing and efficient data processing techniques.
+
+**What I Learned:** Developed practical experience in big data processing, relational database design, and analytical SQL.
+
+---
+
+## 3. Knowledge Graph Research
+
+**Technologies:** Knowledge Graphs · Data Modeling · Graph Representation
+
+Participating in a research project exploring how Knowledge Graphs can represent relationships within the Met Career Compass dataset.
+
+**Research Focus:**
+- Exploring graph representations using nodes and relationships.
+- Identifying connections between employers, job postings, industries, and geographic regions.
+- Investigating how graph-based approaches can complement traditional tabular data analysis.
+
+**What I Learned:** Developed an understanding of graph data modeling and its potential applications in business analytics.
+
+---
+
+## 4. Enterprise Risk Analytics
+
+**Technologies:** Python · R · Monte Carlo Simulation · Statistical Modeling
+
+Applied quantitative methods and simulation techniques to evaluate business risks and support decision-making.
+
+**Key Contributions:**
+- Developed statistical models to analyze business uncertainty.
+- Used Monte Carlo simulation to evaluate different decision scenarios.
+- Applied optimization and sensitivity analysis to compare potential outcomes.
+- Interpreted analytical results to support management decisions.
+
+**What I Learned:** Gained experience applying quantitative analysis and simulation to practical business problems.

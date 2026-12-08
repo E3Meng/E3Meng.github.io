@@ -32,3 +32,31 @@ a:hover {
 .navbar {
   font-weight: 500;
 }
+
+
+
+
+/* Project page styling */
+.project-card {
+  background: #ffffff;
+  border: 1px solid #e5e9ef;
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 24px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+.project-tech {
+  color: #2878b5;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.project-card h2 {
+  margin-top: 0;
+}

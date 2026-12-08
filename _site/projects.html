@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>projects – Ethan Meng</title>
+<title>Projects – Ethan Meng</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -29,7 +29,7 @@ ul.task-list li input[type="checkbox"] {
 </style>
 
 
-<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.min.js" integrity="sha384-ZvpUoO/+PpLXR1lu4jmpXWu80pZlYUAfxl5NsBMWOEPSjUn/6Z/hRTt8+pR6L4N2" crossorigin="anonymous"></script><script src="site_libs/quarto-nav/quarto-nav.js"></script>
 <script src="site_libs/quarto-nav/headroom.min.js"></script>
 <script src="site_libs/clipboard/clipboard.min.js"></script>
 <script src="site_libs/quarto-search/autocomplete.umd.js"></script>
@@ -73,6 +73,15 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<script src="https://cdn.jsdelivr.net/npm/requirejs@2.3.6/require.min.js" integrity="sha384-c9c+LnTbwQ3aujuU7ULEPVvgLs+Fn6fJUvIGTsuu1ZcCf11fiEubah0ttpca4ntM sha384-6V1/AdqZRWk1KAlWbKBlGhN7VG4iE/yAZcO6NZPMF8od0vukrvr0tg4qY6NSrItx" crossorigin="anonymous"></script>
+
+<script type="application/javascript">define('jquery', [],function() {return window.jQuery;})</script>
+<script>
+window.PlotlyConfig = {MathJaxConfig: 'local'};
+if (window.MathJax && window.MathJax.Hub && window.MathJax.Hub.Config) {window.MathJax.Hub.Config({SVG: {font: "STIX-Web"}});}
+</script>
+<script type="module">import "https://cdn.plot.ly/plotly-4.1.1.min"</script>
+
 
 
 <link rel="stylesheet" href="styles.css">
@@ -120,13 +129,144 @@ ul.task-list li input[type="checkbox"] {
 <!-- margin-sidebar -->
     
 <!-- main -->
-<main class="content column-page" id="quarto-document-content"><header id="title-block-header" class="quarto-title-block"></header>
+<main class="content column-page" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Projects</h1>
+</div>
 
 
 
+<div class="quarto-title-meta column-page">
+
+    
+  
+    
+  </div>
+  
 
 
+</header>
 
+
+<section id="my-projects" class="level1">
+<h1>My Projects</h1>
+<p>Here are some of the academic and research projects I have worked on, demonstrating my experience in data analytics, machine learning, and business problem-solving.</p>
+<section id="salary-prediction-using-machine-learning" class="level2">
+<h2 class="anchored" data-anchor-id="salary-prediction-using-machine-learning">1. Salary Prediction Using Machine Learning</h2>
+<p><strong>Technologies:</strong> Python · PySpark · Machine Learning · Statistical Modeling</p>
+<p>Developed machine learning models to predict job salaries using the Met Career Compass job postings dataset.</p>
+<p><strong>Key Contributions:</strong> - Processed and prepared job posting data using PySpark. - Built Generalized Linear Regression, Polynomial Regression, and Random Forest models. - Evaluated model performance using RMSE, MAE, R², AIC, and BIC. - Compared model performance to identify the most effective prediction approach.</p>
+<section id="model-performance" class="level3">
+<h3 class="anchored" data-anchor-id="model-performance">Model Performance</h3>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Metric</th>
+<th style="text-align: right;">GLR</th>
+<th style="text-align: right;">Polynomial</th>
+<th style="text-align: right;">Random Forest</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>RMSE</td>
+<td style="text-align: right;">$28,841.41</td>
+<td style="text-align: right;">$29,301.92</td>
+<td style="text-align: right;"><strong>$25,703.13</strong></td>
+</tr>
+<tr class="even">
+<td>MAE</td>
+<td style="text-align: right;">$16,928.31</td>
+<td style="text-align: right;">$17,214.72</td>
+<td style="text-align: right;"><strong>$14,927.88</strong></td>
+</tr>
+<tr class="odd">
+<td>R²</td>
+<td style="text-align: right;">0.2371</td>
+<td style="text-align: right;">0.2125</td>
+<td style="text-align: right;"><strong>0.3941</strong></td>
+</tr>
+<tr class="even">
+<td>AIC</td>
+<td style="text-align: right;"><strong>24,285.46</strong></td>
+<td style="text-align: right;">24,285.97</td>
+<td style="text-align: right;">N/A</td>
+</tr>
+<tr class="odd">
+<td>BIC</td>
+<td style="text-align: right;"><strong>24,646.59</strong></td>
+<td style="text-align: right;">24,652.05</td>
+<td style="text-align: right;">N/A</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Key Findings:</strong></p>
+<p>Random Forest achieved the best predictive performance, with the lowest RMSE and MAE and the highest R². It explained approximately 39.41% of the salary variation in the test dataset. GLR had slightly lower AIC and BIC than Polynomial Regression, while Polynomial Regression did not improve prediction accuracy.</p>
+<p><strong>What I Learned:</strong> Gained practical experience in distributed data processing, feature engineering, machine learning pipelines, and model evaluation using PySpark.</p>
+</section>
+<section id="model-performance-visualization" class="level3">
+<h3 class="anchored" data-anchor-id="model-performance-visualization">Model Performance Visualization</h3>
+<div id="88c15d48" class="cell" data-execution_count="1">
+<div class="cell-output cell-output-display">
+<div style="height:450px; width:100%;">            <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-svg.min.js"></script><script>if (window.MathJax && window.MathJax.Hub && window.MathJax.Hub.Config) {window.MathJax.Hub.Config({SVG: {font: "STIX-Web"}});}</script>                <script>window.PlotlyConfig = {MathJaxConfig: 'local'};</script>
+        <script charset="utf-8" src="https://cdn.plot.ly/plotly-4.1.1.min.js" integrity="sha256-O24V1F27f8pb0glCkelh3cVHLNiHAJ5gCaVtq2aNch8=" crossorigin="anonymous"></script>                <div id="d7a6b98a-1a14-4678-8b14-d8d66314d92c" class="plotly-graph-div" style="height:100%; width:100%;"></div>            <script>                window.PLOTLYENV=window.PLOTLYENV || {};                                if (document.getElementById("d7a6b98a-1a14-4678-8b14-d8d66314d92c")) {                    Plotly.newPlot(                        "d7a6b98a-1a14-4678-8b14-d8d66314d92c",                        [{"alignmentgroup":"True","hovertemplate":"Model Type=GLR\u003cbr\u003eEvaluation Metric=%{x}\u003cbr\u003ePrediction Error ($)=%{y}\u003cextra\u003e\u003c\u002fextra\u003e","legendgroup":"GLR","marker":{"color":"#2878B5","pattern":{"shape":""}},"name":"GLR","offsetgroup":"GLR","orientation":"v","showlegend":true,"textposition":"auto","texttemplate":"%{y:,.0f}","x":["RMSE","MAE"],"xaxis":"x","y":{"dtype":"f8","bdata":"16NwPVoq3EBxPQrXE4jQQA=="},"yaxis":"y","type":"bar"},{"alignmentgroup":"True","hovertemplate":"Model Type=Polynomial\u003cbr\u003eEvaluation Metric=%{x}\u003cbr\u003ePrediction Error ($)=%{y}\u003cextra\u003e\u003c\u002fextra\u003e","legendgroup":"Polynomial","marker":{"color":"#E69F00","pattern":{"shape":""}},"name":"Polynomial","offsetgroup":"Polynomial","orientation":"v","showlegend":true,"textposition":"auto","texttemplate":"%{y:,.0f}","x":["RMSE","MAE"],"xaxis":"x","y":{"dtype":"f8","bdata":"FK5H4Xqd3EBI4XoUrs\u002fQQA=="},"yaxis":"y","type":"bar"},{"alignmentgroup":"True","hovertemplate":"Model Type=Random Forest\u003cbr\u003eEvaluation Metric=%{x}\u003cbr\u003ePrediction Error ($)=%{y}\u003cextra\u003e\u003c\u002fextra\u003e","legendgroup":"Random Forest","marker":{"color":"#269B75","pattern":{"shape":""}},"name":"Random Forest","offsetgroup":"Random Forest","orientation":"v","showlegend":true,"textposition":"auto","texttemplate":"%{y:,.0f}","x":["RMSE","MAE"],"xaxis":"x","y":{"dtype":"f8","bdata":"H4XrUcgZ2UA9Ctej8CfNQA=="},"yaxis":"y","type":"bar"}],                        {"template":{"data":{"barpolar":[{"marker":{"line":{"color":"white","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"barpolar"}],"bar":[{"error_x":{"color":"#2a3f5f"},"error_y":{"color":"#2a3f5f"},"marker":{"line":{"color":"white","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"bar"}],"carpet":[{"aaxis":{"endlinecolor":"#2a3f5f","gridcolor":"#C8D4E3","linecolor":"#C8D4E3","minorgridcolor":"#C8D4E3","startlinecolor":"#2a3f5f"},"baxis":{"endlinecolor":"#2a3f5f","gridcolor":"#C8D4E3","linecolor":"#C8D4E3","minorgridcolor":"#C8D4E3","startlinecolor":"#2a3f5f"},"type":"carpet"}],"choropleth":[{"colorbar":{"outlinewidth":0,"ticks":""},"type":"choropleth"}],"contourcarpet":[{"colorbar":{"outlinewidth":0,"ticks":""},"type":"contourcarpet"}],"contour":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"contour"}],"heatmap":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"heatmap"}],"histogram2dcontour":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"histogram2dcontour"}],"histogram2d":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"histogram2d"}],"histogram":[{"marker":{"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"histogram"}],"mesh3d":[{"colorbar":{"outlinewidth":0,"ticks":""},"type":"mesh3d"}],"parcoords":[{"line":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"parcoords"}],"pie":[{"automargin":true,"type":"pie"}],"scatter3d":[{"line":{"colorbar":{"outlinewidth":0,"ticks":""}},"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatter3d"}],"scattercarpet":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattercarpet"}],"scattergeo":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattergeo"}],"scattergl":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattergl"}],"scattermap":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattermap"}],"scatterpolargl":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatterpolargl"}],"scatterpolar":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatterpolar"}],"scatter":[{"fillpattern":{"fillmode":"overlay","size":10,"solidity":0.2},"type":"scatter"}],"scatterternary":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatterternary"}],"surface":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"surface"}],"table":[{"cells":{"fill":{"color":"#EBF0F8"},"line":{"color":"white"}},"header":{"fill":{"color":"#C8D4E3"},"line":{"color":"white"}},"type":"table"}]},"layout":{"annotationdefaults":{"arrowcolor":"#2a3f5f","arrowhead":0,"arrowwidth":1},"autotypenumbers":"strict","coloraxis":{"colorbar":{"outlinewidth":0,"ticks":""}},"colorscale":{"diverging":[[0,"#8e0152"],[0.1,"#c51b7d"],[0.2,"#de77ae"],[0.3,"#f1b6da"],[0.4,"#fde0ef"],[0.5,"#f7f7f7"],[0.6,"#e6f5d0"],[0.7,"#b8e186"],[0.8,"#7fbc41"],[0.9,"#4d9221"],[1,"#276419"]],"sequential":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"sequentialminus":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]},"colorway":["#636efa","#EF553B","#00cc96","#ab63fa","#FFA15A","#19d3f3","#FF6692","#B6E880","#FF97FF","#FECB52"],"font":{"color":"#2a3f5f"},"geo":{"bgcolor":"white","lakecolor":"white","landcolor":"white","showlakes":true,"showland":true,"subunitcolor":"#C8D4E3"},"hoverlabel":{"align":"left"},"hovermode":"closest","margin":{"b":0,"l":0,"r":0,"t":30},"paper_bgcolor":"white","plot_bgcolor":"white","polar":{"angularaxis":{"gridcolor":"#EBF0F8","linecolor":"#EBF0F8","ticks":""},"bgcolor":"white","radialaxis":{"gridcolor":"#EBF0F8","linecolor":"#EBF0F8","ticks":""}},"scene":{"xaxis":{"backgroundcolor":"white","gridcolor":"#DFE8F3","gridwidth":2,"linecolor":"#EBF0F8","showbackground":true,"ticks":"","zerolinecolor":"#EBF0F8"},"yaxis":{"backgroundcolor":"white","gridcolor":"#DFE8F3","gridwidth":2,"linecolor":"#EBF0F8","showbackground":true,"ticks":"","zerolinecolor":"#EBF0F8"},"zaxis":{"backgroundcolor":"white","gridcolor":"#DFE8F3","gridwidth":2,"linecolor":"#EBF0F8","showbackground":true,"ticks":"","zerolinecolor":"#EBF0F8"}},"shapedefaults":{"line":{"color":"#2a3f5f"}},"ternary":{"aaxis":{"gridcolor":"#DFE8F3","linecolor":"#A2B1C6","ticks":""},"baxis":{"gridcolor":"#DFE8F3","linecolor":"#A2B1C6","ticks":""},"bgcolor":"white","caxis":{"gridcolor":"#DFE8F3","linecolor":"#A2B1C6","ticks":""}},"title":{"x":0.05},"xaxis":{"automargin":true,"gridcolor":"#EBF0F8","linecolor":"#EBF0F8","ticks":"","title":{"standoff":15},"zerolinecolor":"#EBF0F8","zerolinewidth":2},"yaxis":{"automargin":true,"gridcolor":"#EBF0F8","linecolor":"#EBF0F8","ticks":"","title":{"standoff":15},"zerolinecolor":"#EBF0F8","zerolinewidth":2}}},"xaxis":{"anchor":"y","domain":[0.0,1.0],"title":{"text":"Evaluation Metric"}},"yaxis":{"anchor":"x","domain":[0.0,1.0],"title":{"text":"Prediction Error ($)"},"tickprefix":"$","tickformat":","},"legend":{"title":{"text":"Model Type"},"tracegroupgap":0},"title":{"text":"Model Prediction Error Comparison","x":0.5},"barmode":"group","height":450},                        {"responsive": true}                    ).then(function(){
+                            
+var gd = document.getElementById('d7a6b98a-1a14-4678-8b14-d8d66314d92c');
+var x = new MutationObserver(function (mutations, observer) {{
+        var display = window.getComputedStyle(gd).display;
+        if (!display || display === 'none') {{
+            console.log([gd, 'removed!']);
+            Plotly.purge(gd);
+            observer.disconnect();
+        }}
+}});
+
+// Listen for the removal of the full notebook cells
+var notebookContainer = gd.closest('#notebook-container');
+if (notebookContainer) {{
+    x.observe(notebookContainer, {childList: true});
+}}
+
+// Listen for the clearing of the current output cell
+var outputEl = gd.closest('.output');
+if (outputEl) {{
+    x.observe(outputEl, {childList: true});
+}}
+
+                        })                };            </script>        </div>
+</div>
+</div>
+<hr>
+</section>
+</section>
+<section id="met-career-compass-data-analysis" class="level2">
+<h2 class="anchored" data-anchor-id="met-career-compass-data-analysis">2. Met Career Compass Data Analysis</h2>
+<p><strong>Technologies:</strong> PySpark · SQL · DuckDB · Python</p>
+<p>Worked with a large job market dataset to explore employment trends and transform raw data into structured, analytical datasets.</p>
+<p><strong>Key Contributions:</strong> - Processed large volumes of job posting data using PySpark. - Designed relational tables for job postings, companies, industries, and locations. - Used SQL to analyze salary trends, employment patterns, and geographic differences. - Explored data warehousing and efficient data processing techniques.</p>
+<p><strong>What I Learned:</strong> Developed practical experience in big data processing, relational database design, and analytical SQL.</p>
+<hr>
+</section>
+<section id="knowledge-graph-research" class="level2">
+<h2 class="anchored" data-anchor-id="knowledge-graph-research">3. Knowledge Graph Research</h2>
+<p><strong>Technologies:</strong> Knowledge Graphs · Data Modeling · Graph Representation</p>
+<p>Participating in a research project exploring how Knowledge Graphs can represent relationships within the Met Career Compass dataset.</p>
+<p><strong>Research Focus:</strong> - Exploring graph representations using nodes and relationships. - Identifying connections between employers, job postings, industries, and geographic regions. - Investigating how graph-based approaches can complement traditional tabular data analysis.</p>
+<p><strong>What I Learned:</strong> Developed an understanding of graph data modeling and its potential applications in business analytics.</p>
+<hr>
+</section>
+<section id="enterprise-risk-analytics" class="level2">
+<h2 class="anchored" data-anchor-id="enterprise-risk-analytics">4. Enterprise Risk Analytics</h2>
+<p><strong>Technologies:</strong> Python · R · Monte Carlo Simulation · Statistical Modeling</p>
+<p>Applied quantitative methods and simulation techniques to evaluate business risks and support decision-making.</p>
+<p><strong>Key Contributions:</strong> - Developed statistical models to analyze business uncertainty. - Used Monte Carlo simulation to evaluate different decision scenarios. - Applied optimization and sensitivity analysis to compare potential outcomes. - Interpreted analytical results to support management decisions.</p>
+<p><strong>What I Learned:</strong> Gained experience applying quantitative analysis and simulation to practical business problems.</p>
+
+
+</section>
+</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
