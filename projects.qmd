@@ -117,6 +117,28 @@ Participating in a research project exploring how Knowledge Graphs can represent
 
 **What I Learned:** Developed an understanding of graph data modeling and its potential applications in business analytics.
 
+### Research Presentation
+
+The following presentation introduces the Knowledge Graph concept, its data representation, and potential applications to the Met Career Compass dataset.
+
+<!-- [Download PowerPoint Presentation](files/knowledge_graph_presentation.pptx) -->
+
+<div style="
+  display:flex;
+  justify-content: center;
+  width: 100%;
+">
+
+<iframe
+  src="files/Knowledge Graph.pdf#toolbar=0"
+  width="80%"
+  height="450px"
+  oncontextmenu="return false;"
+  style="border: 1px solid #ddd; border-radius: 8px;">
+</iframe>
+
+</div>
+
 ---
 
 ## 4. Enterprise Risk Analytics

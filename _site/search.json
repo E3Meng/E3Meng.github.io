@@ -53,7 +53,7 @@
     "href": "projects.html",
     "title": "Projects",
     "section": "",
-    "text": "Here are some of the academic and research projects I have worked on, demonstrating my experience in data analytics, machine learning, and business problem-solving.\n\n\nTechnologies: Python · PySpark · Machine Learning · Statistical Modeling\nDeveloped machine learning models to predict job salaries using the Met Career Compass job postings dataset.\nKey Contributions: - Processed and prepared job posting data using PySpark. - Built Generalized Linear Regression, Polynomial Regression, and Random Forest models. - Evaluated model performance using RMSE, MAE, R², AIC, and BIC. - Compared model performance to identify the most effective prediction approach.\n\n\n\n\n\nMetric\nGLR\nPolynomial\nRandom Forest\n\n\n\n\nRMSE\n$28,841.41\n$29,301.92\n$25,703.13\n\n\nMAE\n$16,928.31\n$17,214.72\n$14,927.88\n\n\nR²\n0.2371\n0.2125\n0.3941\n\n\nAIC\n24,285.46\n24,285.97\nN/A\n\n\nBIC\n24,646.59\n24,652.05\nN/A\n\n\n\nKey Findings:\nRandom Forest achieved the best predictive performance, with the lowest RMSE and MAE and the highest R². It explained approximately 39.41% of the salary variation in the test dataset. GLR had slightly lower AIC and BIC than Polynomial Regression, while Polynomial Regression did not improve prediction accuracy.\nWhat I Learned: Gained practical experience in distributed data processing, feature engineering, machine learning pipelines, and model evaluation using PySpark.\n\n\n\n\n\n                            \n                                            \n\n\n\n\n\n\n\nTechnologies: PySpark · SQL · DuckDB · Python\nWorked with a large job market dataset to explore employment trends and transform raw data into structured, analytical datasets.\nKey Contributions: - Processed large volumes of job posting data using PySpark. - Designed relational tables for job postings, companies, industries, and locations. - Used SQL to analyze salary trends, employment patterns, and geographic differences. - Explored data warehousing and efficient data processing techniques.\nWhat I Learned: Developed practical experience in big data processing, relational database design, and analytical SQL.\n\n\n\n\nTechnologies: Knowledge Graphs · Data Modeling · Graph Representation\nParticipating in a research project exploring how Knowledge Graphs can represent relationships within the Met Career Compass dataset.\nResearch Focus: - Exploring graph representations using nodes and relationships. - Identifying connections between employers, job postings, industries, and geographic regions. - Investigating how graph-based approaches can complement traditional tabular data analysis.\nWhat I Learned: Developed an understanding of graph data modeling and its potential applications in business analytics.\n\n\n\n\nTechnologies: Python · R · Monte Carlo Simulation · Statistical Modeling\nApplied quantitative methods and simulation techniques to evaluate business risks and support decision-making.\nKey Contributions: - Developed statistical models to analyze business uncertainty. - Used Monte Carlo simulation to evaluate different decision scenarios. - Applied optimization and sensitivity analysis to compare potential outcomes. - Interpreted analytical results to support management decisions.\nWhat I Learned: Gained experience applying quantitative analysis and simulation to practical business problems."
+    "text": "Here are some of the academic and research projects I have worked on, demonstrating my experience in data analytics, machine learning, and business problem-solving.\n\n\nTechnologies: Python · PySpark · Machine Learning · Statistical Modeling\nDeveloped machine learning models to predict job salaries using the Met Career Compass job postings dataset.\nKey Contributions: - Processed and prepared job posting data using PySpark. - Built Generalized Linear Regression, Polynomial Regression, and Random Forest models. - Evaluated model performance using RMSE, MAE, R², AIC, and BIC. - Compared model performance to identify the most effective prediction approach.\n\n\n\n\n\nMetric\nGLR\nPolynomial\nRandom Forest\n\n\n\n\nRMSE\n$28,841.41\n$29,301.92\n$25,703.13\n\n\nMAE\n$16,928.31\n$17,214.72\n$14,927.88\n\n\nR²\n0.2371\n0.2125\n0.3941\n\n\nAIC\n24,285.46\n24,285.97\nN/A\n\n\nBIC\n24,646.59\n24,652.05\nN/A\n\n\n\nKey Findings:\nRandom Forest achieved the best predictive performance, with the lowest RMSE and MAE and the highest R². It explained approximately 39.41% of the salary variation in the test dataset. GLR had slightly lower AIC and BIC than Polynomial Regression, while Polynomial Regression did not improve prediction accuracy.\nWhat I Learned: Gained practical experience in distributed data processing, feature engineering, machine learning pipelines, and model evaluation using PySpark.\n\n\n\n\n\n                            \n                                            \n\n\n\n\n\n\n\nTechnologies: PySpark · SQL · DuckDB · Python\nWorked with a large job market dataset to explore employment trends and transform raw data into structured, analytical datasets.\nKey Contributions: - Processed large volumes of job posting data using PySpark. - Designed relational tables for job postings, companies, industries, and locations. - Used SQL to analyze salary trends, employment patterns, and geographic differences. - Explored data warehousing and efficient data processing techniques.\nWhat I Learned: Developed practical experience in big data processing, relational database design, and analytical SQL.\n\n\n\n\nTechnologies: Knowledge Graphs · Data Modeling · Graph Representation\nParticipating in a research project exploring how Knowledge Graphs can represent relationships within the Met Career Compass dataset.\nResearch Focus: - Exploring graph representations using nodes and relationships. - Identifying connections between employers, job postings, industries, and geographic regions. - Investigating how graph-based approaches can complement traditional tabular data analysis.\nWhat I Learned: Developed an understanding of graph data modeling and its potential applications in business analytics.\n\n\nThe following presentation introduces the Knowledge Graph concept, its data representation, and potential applications to the Met Career Compass dataset.\n\n\n\n\n\n\n\n\n\n\nTechnologies: Python · R · Monte Carlo Simulation · Statistical Modeling\nApplied quantitative methods and simulation techniques to evaluate business risks and support decision-making.\nKey Contributions: - Developed statistical models to analyze business uncertainty. - Used Monte Carlo simulation to evaluate different decision scenarios. - Applied optimization and sensitivity analysis to compare potential outcomes. - Interpreted analytical results to support management decisions.\nWhat I Learned: Gained experience applying quantitative analysis and simulation to practical business problems."
   },
   {
     "objectID": "projects.html#salary-prediction-using-machine-learning",
@@ -74,7 +74,7 @@
     "href": "projects.html#knowledge-graph-research",
     "title": "Projects",
     "section": "",
-    "text": "Technologies: Knowledge Graphs · Data Modeling · Graph Representation\nParticipating in a research project exploring how Knowledge Graphs can represent relationships within the Met Career Compass dataset.\nResearch Focus: - Exploring graph representations using nodes and relationships. - Identifying connections between employers, job postings, industries, and geographic regions. - Investigating how graph-based approaches can complement traditional tabular data analysis.\nWhat I Learned: Developed an understanding of graph data modeling and its potential applications in business analytics."
+    "text": "Technologies: Knowledge Graphs · Data Modeling · Graph Representation\nParticipating in a research project exploring how Knowledge Graphs can represent relationships within the Met Career Compass dataset.\nResearch Focus: - Exploring graph representations using nodes and relationships. - Identifying connections between employers, job postings, industries, and geographic regions. - Investigating how graph-based approaches can complement traditional tabular data analysis.\nWhat I Learned: Developed an understanding of graph data modeling and its potential applications in business analytics.\n\n\nThe following presentation introduces the Knowledge Graph concept, its data representation, and potential applications to the Met Career Compass dataset."
   },
   {
     "objectID": "projects.html#enterprise-risk-analytics",
@@ -82,5 +82,40 @@
     "title": "Projects",
     "section": "",
     "text": "Technologies: Python · R · Monte Carlo Simulation · Statistical Modeling\nApplied quantitative methods and simulation techniques to evaluate business risks and support decision-making.\nKey Contributions: - Developed statistical models to analyze business uncertainty. - Used Monte Carlo simulation to evaluate different decision scenarios. - Applied optimization and sensitivity analysis to compare potential outcomes. - Interpreted analytical results to support management decisions.\nWhat I Learned: Gained experience applying quantitative analysis and simulation to practical business problems."
+  },
+  {
+    "objectID": "cv.html",
+    "href": "cv.html",
+    "title": "Curriculum Vitae",
+    "section": "",
+    "text": "Applied Business Analytics | Boston University\n\n\nGraduate student in Applied Business Analytics at Boston University with experience in data analytics, statistical modeling, machine learning, and big data processing. Skilled in Python, R, SQL, and PySpark, with experience transforming complex datasets into meaningful business insights. Interested in applying analytical and technical skills to solve business problems and support data-driven decision-making.\n\n\n\nDownload My Resume (PDF)"
+  },
+  {
+    "objectID": "cv.html#professional-summary",
+    "href": "cv.html#professional-summary",
+    "title": "Curriculum Vitae",
+    "section": "",
+    "text": "Graduate student in Applied Business Analytics at Boston University with experience in data analytics, statistical modeling, machine learning, and big data processing. Skilled in Python, R, SQL, and PySpark, with experience transforming complex datasets into meaningful business insights. Interested in applying analytical and technical skills to solve business problems and support data-driven decision-making."
+  },
+  {
+    "objectID": "cv.html#resume",
+    "href": "cv.html#resume",
+    "title": "Curriculum Vitae",
+    "section": "",
+    "text": "Download My Resume (PDF)"
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact",
+    "section": "",
+    "text": "Thank you for visiting my portfolio.\nI am open to connecting with professionals, discussing analytics projects, and exploring opportunities in data analytics, business intelligence, and data science.\n\n\n\nEmail: meng@bu.edu; mengyq.ethan@qq.com\nLinkedIn: Connect with me on LinkedIn\nGitHub: View my GitHub projects"
+  },
+  {
+    "objectID": "contact.html#contact-information",
+    "href": "contact.html#contact-information",
+    "title": "Contact",
+    "section": "",
+    "text": "Email: meng@bu.edu; mengyq.ethan@qq.com\nLinkedIn: Connect with me on LinkedIn\nGitHub: View my GitHub projects"
   }
 ]

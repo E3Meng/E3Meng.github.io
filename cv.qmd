@@ -1,0 +1,22 @@
+---
+title: "Curriculum Vitae"
+---
+
+# Ethan Meng
+
+**Applied Business Analytics | Boston University**
+
+## Professional Summary
+
+Graduate student in Applied Business Analytics at Boston University with experience in data analytics, statistical modeling, machine learning, and big data processing. Skilled in Python, R, SQL, and PySpark, with experience transforming complex datasets into meaningful business insights. Interested in applying analytical and technical skills to solve business problems and support data-driven decision-making.
+
+## Resume
+
+[Download My Resume (PDF)](files/Resume.pdf)
+
+<iframe
+  src="files/Resume.pdf"
+  width="100%"
+  height="600px"
+  style="border: 1px solid #ddd; border-radius: 8px;">
+</iframe>

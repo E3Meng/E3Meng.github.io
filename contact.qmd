@@ -1,0 +1,15 @@
+---
+title: "Contact"
+---
+
+# Get in Touch
+
+Thank you for visiting my portfolio.
+
+I am open to connecting with professionals, discussing analytics projects, and exploring opportunities in data analytics, business intelligence, and data science.
+
+## Contact Information
+
+- **Email:** meng@bu.edu; mengyq.ethan@qq.com
+- **LinkedIn:** [Connect with me on LinkedIn](NO_LINKEDIN_URL_YET)
+- **GitHub:** [View my GitHub projects](https://github.com/E3Meng)
